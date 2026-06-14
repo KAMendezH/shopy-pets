@@ -1,0 +1,80 @@
+.SectionCarrusel{
+    /* display: grid;
+    align-items: center;
+    gap: 0;
+    grid-template-rows: 1fr 5fr 1fr;
+    grid-template-areas: 
+    "titulo titulo"
+    "cards cards"
+    "cards cards"
+    "cards cards"
+    "cards cards"
+    "boton boton"
+    ;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    height: 100dvh;
+    background-color: aqua; */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.SectionCarrusel__div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-area: cards; 
+    height: 100%;
+}
+
+.SectionCarrousel__div__titulo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    grid-area: titulo;
+    padding: 0 10px;
+}
+
+
+
+
+.SectionCarrousel__carruselContainer{
+    display: flex;
+    gap: 1rem;
+    height: 100%;
+    align-items: center;
+    justify-content: space-between;
+    overflow-x: auto;
+    scroll-behavior:smooth;
+    scrollbar-color: var(--color-naranja-primario) var(--color-verde-oscuro) ;
+    scrollbar-width: none;
+}
+
+
+.SectionCarrousel__boton{
+    grid-area: boton;
+    display: flex;
+    justify-content: center;
+}
+
+.SectionCarrusel__NavLink{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-verde);
+    padding: .6rem 2rem;
+    border: solid 3px var(--color-naranja-primario);
+    border-radius: 20px;
+    width: 100%;
+    max-width: 700px;
+    text-decoration: none;
+    transition: background-color .2s;
+    &:hover{
+        background-color: #4e8692;
+    }
+}

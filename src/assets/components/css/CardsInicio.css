@@ -1,0 +1,38 @@
+.CardsInicio{
+    height: 100%;
+    width: clamp(200px, 225px , 250px);
+
+    border: solid 5px var(--color-naranja-primario);
+
+    position: relative;
+    background-size: cover;
+}
+
+.CardsInicio__background{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, #000, #0000002f);
+    z-index: 1;
+}
+
+.CardsInicio__content{
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    position: relative;
+    z-index: 2;
+    gap: .2rem;
+    padding: .2rem;
+}
+
+.CardsInicio__span{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}

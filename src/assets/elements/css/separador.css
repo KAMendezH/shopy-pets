@@ -1,0 +1,16 @@
+.Separador{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+}
+
+.Separador__icon{
+    font-size: 7rem;
+}
+
+.Separador__div{
+    height:2px;
+    width: 100%;
+}

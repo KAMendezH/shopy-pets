@@ -1,0 +1,15 @@
+.Space{
+    padding: .5rem;
+    /* background-color: var(--color-verde); */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    flex-wrap: nowrap;
+    gap: 3.5rem;
+}
+.SpaceIcon{
+    /* color: var(--color-naranja-primario); */
+    font-size: 2.3rem;
+    flex-shrink: 0;
+}

@@ -1,0 +1,76 @@
+.Header__container{
+    padding: .5rem;
+    width: 100%;
+}
+.Header{
+    height: 55px;
+    width: 100%;
+    background-color: #fff;
+    border: solid 3px var(--color-verde);
+    border-radius: 50px;
+    padding: .2rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Header__logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Header__icon{
+    font-size: 2rem;
+}
+.Header__nav{
+    display: none;
+}
+.Header__nav__link{
+    text-decoration: none;
+    font-family: var(--fuente-principal);
+    &:hover{
+        text-decoration: underline var(--color-verde) 2px;
+    }
+}
+
+.Header__nav__link--active{
+    text-decoration: underline var(--color-verde) 2px;
+}
+
+
+/* MENÚ HAMBURGUESA */
+.Header__menuHamburguesa{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Header__MenuIcon{
+    font-size: 1.4rem;
+    color: var(--color-verde);
+}
+
+
+
+
+.Header__nav__p{
+    font-family: var(--fuente-principal);
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    font-weight: 500;
+    color: var(--color-verde);
+    
+}
+
+@media (min-width: 540px) {
+    .Header__menuHamburguesa{
+        display: none;
+    }
+
+    .Header__nav{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+}

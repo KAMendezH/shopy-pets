@@ -1,0 +1,83 @@
+.AdopcionesCard{
+    border: solid 3px var(--color-verde-oscuro);
+    width: "50%";
+    max-width: 450px;
+    height: 350px;
+    background-color: #cecbcb;
+    display: grid;
+    grid-template-rows: 1fr 5fr 1fr;
+    flex-shrink: 0;
+}
+
+/* HEADER */
+.AdopcionesCard__header{
+    background-color: var(--color-verde-oscuro);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: .1rem;
+}
+
+/* ICONO */
+.AdopcionesCard__icon{
+    font-size: clamp(2rem, 4vw, 2.2rem);
+}
+
+
+
+/* CONTENIDO PRINCIPAL */
+.AdopcionesCard__main{
+    padding: .5rem;
+    display: grid;
+    grid-template-columns: 120px 1.5fr;
+    gap: 5px
+}
+.AdopcionesCard__ul{
+    padding: 0;
+}
+
+.AdopcionesCards__li{
+    list-style:inside;
+    font-size: clamp(.6rem, 2vw, .8rem);
+}
+
+
+
+/* HISTORIA Y CONSIDERACIONES */
+.AdopcionesCards__segundoContenedor{
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+.AdopcionesCards__p{
+    font-size: clamp(.8rem, 2vw, .9rem);
+    
+}
+
+.AdopcionesCards__span{
+    font-size: clamp(.8rem, 2vw, .9rem);
+    font-weight: bold;
+}
+
+
+
+/* BOTÓN */
+.Adopciones__a__contenedor{
+    padding: .5rem;
+}
+.Adopciones__a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    border: solid 4px var(--color-naranja-primario);
+    border-radius: 10px;
+    height: 2rem;
+    padding: 1rem .2rem;
+    text-decoration: none;
+    background-color: var(--color-verde-oscuro);
+    transition: background-color .3s;
+    &:hover{
+        background-color: #44727c;
+    }
+}

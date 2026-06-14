@@ -1,0 +1,107 @@
+.Modal{
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999999999999999999999999999999999 !important;
+    background-color: rgba(0, 0, 0, 0.945);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+
+.Modal--active{
+    opacity: 1;
+    pointer-events: all;
+}
+
+.Modal--close{
+    transition: opacity .3s .3s;
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+
+.Modal__content{
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 1rem;
+    width: 100%;
+    max-width: 250px;
+    height: 55%;
+    position: relative;
+    z-index: 1;
+    clip-path: polygon(50% 50%, 50% 50%, 50% 50%, 50% 50%);
+}
+
+.Modal__content--active{
+    animation: modalActive .4s ease-in-out  1 normal forwards;
+}
+
+.Modal__content--close{
+    animation: modalClose .2s ease-in  1 normal forwards;
+}
+
+
+@keyframes modalActive {
+    from{
+        clip-path: polygon(50% 50%, 50% 50%, 50% 50%, 50% 50%);
+    }
+    to{
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+}
+
+@keyframes modalClose {
+    from{
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+    to{
+        clip-path: polygon(50% 50%, 50% 50%, 50% 50%, 50% 50%);
+    }
+}
+
+
+
+
+
+
+/* LOGO Y CERRAR */
+.Modal__icons{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.2rem;
+}
+.Modal__closeModal{
+    font-size: clamp(1.8rem, 4vw, 2rem);
+}
+
+/* NAVEGACIÓN */
+.Modal__ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 2rem;
+    list-style: none;
+}
+
+.Modal__li{
+    width: 100%;
+}
+
+.Modal__NavLink{
+    display: flex;
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.Modal__NavLink__Active{
+    background-color: #cfcfcf;
+}

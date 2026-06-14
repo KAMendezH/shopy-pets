@@ -1,0 +1,62 @@
+
+
+.OfertasCards{
+    padding: .5rem;
+    display: grid;
+    grid-template-rows: 150px 3fr;
+    border: solid 4px var(--color-naranja-primario);
+    height: 350px;
+    min-width: 215px;
+    gap: .5rem;
+    background-color: var(--color-verde);
+}
+
+
+
+/* CONTNEDOR DE IMAGEN E IMAGEN */
+
+.OfertasCards__div__imagen{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.OfertasCards__imagen{
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    border: solid 3px var(--color-naranja-primario)
+}
+
+/* CONTENEDOR DE PARTE INFERIOR */
+.OfertasCards__inferior{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    justify-content: space-between;
+}
+
+/* detalles */
+
+.OfertasCards__ul{
+    list-style-type: none;
+}
+
+.OfertasCards__li{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    list-style: none;
+}
+
+/* Botón */
+.OfertasCards__boton{
+    background-color: var(--color-verde-oscuro);
+    text-decoration: none;
+    border: solid 3px var(--color-naranja-primario);
+    display: flex;
+    width: 100%;
+    padding: 4px 8px;
+    justify-content: center;
+    border-radius: 10px;
+}
