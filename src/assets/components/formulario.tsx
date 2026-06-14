@@ -14,6 +14,7 @@ export default function Formulario() {
     const [email, setEmail] = useState<string>("");
     const [concepto, setConcepto] = useState<string>("");
 
+    const message = `${nombre}, ${telefono}, ${email}, ${concepto}`
 
     return (
         <section className='Form__contenedor'>
@@ -37,11 +38,12 @@ export default function Formulario() {
                 <Input color='#fff' backgroundColor='#1b3034' name="nombre" setState={setEmail} borderRadius='5px' />
 
                 <Titulos text='Nombre *' fontFamily='"Roboto", sans-serif' fontSize='clamp(.8rem, 2vw, 1rem)' textAlign='start' fontWeight='300'/>
-                <Input color='#fff' backgroundColor='#1b3034' name="nombre" setState={setNombre} borderRadius='5px' textArea={true} height='4rem'/>
+                <Input color='#fff' backgroundColor='#1b3034' name="nombre" setState={setConcepto} borderRadius='5px' textArea={true} height='4rem'/>
 
                 <div className="Form__enlace__content">
                     <a href="#" className='Form__a'><p style={{color: "#fff", textAlign: "center", fontFamily: '"Roboto", sans-serif', fontSize: "clamp(1rem, 2vw, .8rem)"}}>Enviar por WhatsApp</p></a>
                 </div>
+                <p style={{display: "none"}}>{message}</p>
             </form>
 
         </section>
