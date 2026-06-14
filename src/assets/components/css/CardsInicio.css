@@ -1,6 +1,6 @@
 .CardsInicio{
-    height: 300px;
-    width: clamp(200px, 225px , 250px);
+    height: 350px;
+    width: 200px;
 
     border: solid 5px var(--color-naranja-primario);
 

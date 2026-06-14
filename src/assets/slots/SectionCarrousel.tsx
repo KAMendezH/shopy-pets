@@ -12,9 +12,9 @@ import Titulos from '../elements/titulos';
 // TYPE
 import type { SectionCarruselProps } from '../../types/types';
 
-export default function SectionCarrusel({ height = "100dvh", backgroundColor = "#fff", titulo, padding = "0px", texto, textoBoton, Component, datos, maxWidth = "700px", minHeight = "100dvh" }: SectionCarruselProps) {
+export default function SectionCarrusel({ backgroundColor = "#fff", titulo, padding = "0px", texto, textoBoton, Component, datos, maxWidth = "700px", minHeight = "100dvh" }: SectionCarruselProps) {
     return (
-        <section className="SectionCarrusel" style={{ height, backgroundColor, padding, minHeight }}>
+        <section className="SectionCarrusel" style={{ minHeight, backgroundColor, padding }}>
 
             <div className='SectionCarrousel__div__titulo'>
                 <Titulos text={titulo} fontFamily='"Roboto", sans-serif' fontSize='clamp(1.8rem, 5vw, 2rem)' />
